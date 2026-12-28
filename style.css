@@ -1,0 +1,324 @@
+:root {
+				--bg: #f4f8f2;
+				--ink: #24352e;
+				--muted: #6d8175;
+				--green: #38745b;
+				--green2: #e1f0e5;
+				--cream: #fffdf6;
+				--line: #dce7dc;
+				--purple: #eadcf5;
+				--yellow: #f8edbd;
+				--shadow: 0 8px 24px #24432a0b;
+			}
+			* {
+				box-sizing: border-box;
+			}
+			body {
+				margin: 0;
+				background: var(--bg);
+				color: var(--ink);
+				font:
+					15px/1.5 system-ui,
+					-apple-system,
+					Segoe UI,
+					sans-serif;
+			}
+			header {
+				padding: 27px 22px 22px;
+				background: linear-gradient(135deg, #d9eedf, #f6f3dd);
+				border-bottom: 1px solid var(--line);
+			}
+			.wrap {
+				max-width: 1440px;
+				margin: auto;
+			}
+			.brand {
+				display: flex;
+				align-items: center;
+				gap: 14px;
+			}
+			.logo {
+				width: 52px;
+				height: 52px;
+				border-radius: 17px;
+				background: #fff9;
+				display: grid;
+				place-items: center;
+				font-size: 29px;
+			}
+			h1 {
+				font-size: clamp(25px, 4vw, 38px);
+				line-height: 1.1;
+				margin: 0;
+			}
+			header p {
+				margin: 8px 0 0;
+				color: #526b5b;
+			}
+			main {
+				max-width: 1440px;
+				margin: 22px auto;
+				padding: 0 20px 45px;
+			}
+			.tabs {
+				display: flex;
+				gap: 9px;
+				flex-wrap: wrap;
+				margin-bottom: 16px;
+			}
+			.tab {
+				border: 1px solid var(--line);
+				border-radius: 13px;
+				background: var(--cream);
+				padding: 11px 16px;
+				cursor: pointer;
+				color: var(--ink);
+				font-weight: 700;
+				box-shadow: var(--shadow);
+			}
+			.tab.active {
+				background: var(--green);
+				color: white;
+				border-color: var(--green);
+			}
+			.toolbar {
+				display: flex;
+				gap: 9px;
+				flex-wrap: wrap;
+				margin: 13px 0 14px;
+			}
+			.search {
+				flex: 1;
+				min-width: 220px;
+			}
+			.search,
+			.select,
+			.btn {
+				border: 1px solid var(--line);
+				border-radius: 11px;
+				padding: 11px 13px;
+				background: white;
+				color: var(--ink);
+				font: inherit;
+			}
+			.btn {
+				cursor: pointer;
+				background: var(--green);
+				color: white;
+				border-color: var(--green);
+				font-weight: 650;
+			}
+			.status {
+				background: var(--cream);
+				border: 1px solid var(--line);
+				padding: 11px 14px;
+				border-radius: 11px;
+				color: var(--muted);
+				margin-bottom: 13px;
+			}
+			.table-wrap {
+				overflow: auto;
+				background: var(--cream);
+				border: 1px solid var(--line);
+				border-radius: 15px;
+				box-shadow: var(--shadow);
+				max-height: 72vh;
+			}
+			table {
+				width: 100%;
+				border-collapse: separate;
+				border-spacing: 0;
+				min-width: 760px;
+			}
+			thead th {
+				position: sticky;
+				top: 0;
+				background: #e8f1e7;
+				color: #385b47;
+				text-align: left;
+				font-size: 12px;
+				text-transform: uppercase;
+				letter-spacing: 0.04em;
+				z-index: 1;
+			}
+			th,
+			td {
+				padding: 10px 12px;
+				border-bottom: 1px solid #e8eee6;
+				vertical-align: middle;
+			}
+			tbody tr:nth-child(even) {
+				background: #f8faf5;
+			}
+			tbody tr:hover {
+				background: #edf5ed;
+			}
+			.item {
+				display: flex;
+				align-items: center;
+				gap: 10px;
+				min-width: 190px;
+			}
+			.item img,
+			.mini {
+				width: 64px;
+				height: 64px;
+				object-fit: contain;
+				border-radius: 9px;
+				background: #edf3e9;
+				padding: 3px;
+				flex: none;
+			}
+			.name {
+				font-weight: 700;
+			}
+			.sub {
+				font-size: 12px;
+				color: var(--muted);
+			}
+			.pill {
+				display: inline-block;
+				padding: 3px 8px;
+				border-radius: 20px;
+				background: var(--green2);
+				color: #426d55;
+				font-size: 12px;
+				white-space: nowrap;
+			}
+			.pill.epic {
+				background: var(--purple);
+				color: #684b80;
+			}
+			.pill.legendary {
+				background: var(--yellow);
+				color: #80671b;
+			}
+			.quality {
+				display: inline-block;
+				padding: 4px 7px;
+				border-radius: 6px;
+			}
+			.quality.epic {
+				background: var(--purple);
+			}
+			.quality.legendary {
+				background: var(--yellow);
+			}
+			.ingredients {
+				display: flex;
+				flex-wrap: wrap;
+				gap: 5px;
+				max-width: 520px;
+			}
+			.ingredient {
+				display: inline-flex;
+				align-items: center;
+				gap: 5px;
+				padding: 4px 7px;
+				border-radius: 7px;
+				background: #eef3eb;
+				font-size: 12px;
+			}
+			.ingredient.epic {
+				background: var(--purple);
+			}
+			.ingredient.legendary {
+				background: var(--yellow);
+			}
+			.pill.special {
+				background: #dcecf4;
+				color: #315d70;
+			}
+			.quality.special {
+				background: #dcecf4;
+				color: #315d70;
+			}
+			.spawn-list {
+				display: flex;
+				flex-wrap: wrap;
+				gap: 5px;
+				min-width: 145px;
+			}
+			.spawn-tag {
+				display: inline-flex;
+				align-items: center;
+				gap: 5px;
+				padding: 3px 7px;
+				border-radius: 7px;
+				background: #edf3e9;
+				color: #42634e;
+				font-size: 12px;
+				white-space: nowrap;
+			}
+			.ingredient img {
+				width: 28px;
+				height: 28px;
+				object-fit: contain;
+			}
+			.cross {
+				display: flex;
+				align-items: center;
+				gap: 7px;
+				flex-wrap: wrap;
+			}
+			.flower-node {
+				display: inline-flex;
+				align-items: center;
+				gap: 5px;
+				background: #f0f5ed;
+				border-radius: 8px;
+				padding: 4px 7px;
+			}
+			.flower-node img {
+				width: 40px;
+				height: 40px;
+				object-fit: contain;
+			}
+			.arrow {
+				color: var(--green);
+				font-weight: 800;
+			}
+			.group-row td {
+				background: #e8f1e7 !important;
+				color: #385b47;
+				font-weight: 800;
+				padding: 8px 12px;
+			}
+			.muted {
+				color: var(--muted);
+			}
+			.empty {
+				text-align: center;
+				padding: 35px;
+				color: var(--muted);
+			}
+			.foot {
+				font-size: 12px;
+				color: var(--muted);
+				margin-top: 13px;
+			}
+			a {
+				color: var(--green);
+			}
+			@media (max-width: 650px) {
+				header {
+					padding: 22px 15px;
+				}
+				main {
+					padding: 0 10px 30px;
+				}
+				.tab {
+					flex: 1;
+					padding: 10px 8px;
+				}
+				.table-wrap {
+					max-height: 75vh;
+				}
+				th,
+				td {
+					padding: 8px;
+				}
+				.item {
+					min-width: 160px;
+				}
+			}

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title>Petit Planet · Codex</title>
+		<meta
+			name="description"
+			content="Catalogue communautaire Petit Planet : créatures, fleurs, cultures et recettes."
+		/>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<header>
+			<div class="wrap">
+				<div class="brand">
+					<div class="logo">🪐</div>
+					<div>
+						<h1>Petit Planet · Mon Codex</h1>
+						<p>
+							Créatures, fleurs, cultures et cuisine, réunies dans
+							un seul carnet ✨
+						</p>
+					</div>
+				</div>
+			</div>
+		</header>
+		<main>
+			<nav class="tabs">
+				<button class="tab active" data-tab="creatures">
+					🐟 Créatures</button
+				><button class="tab" data-tab="flowers">🌷 Fleurs</button
+				><button class="tab" data-tab="crops">🌱 Cultures</button
+				><button class="tab" data-tab="recipes">🍲 Recettes</button>
+			</nav>
+			<div class="toolbar">
+				<input
+					id="search"
+					class="search"
+					placeholder="Rechercher…"
+					autocomplete="off"
+				/><select id="filter" class="select">
+					<option value="">Tous les filtres</option></select
+				><button id="reload" class="btn">↻ Actualiser</button>
+			</div>
+			<div id="status" class="status">
+				Connexion à la base de données…
+			</div>
+			<div id="tableHost"></div>
+			<p class="foot">
+				Données communautaires de
+				<a
+					href="https://miracleparade.com/fra"
+					target="_blank"
+					rel="noopener"
+					>Miracle Parade</a
+				>
+				via son API publique non officielle. Les données et images
+				restent la propriété de leurs ayants droit.
+			</p>
+		</main>
+		<script src="script.js" defer></script>
+	</body>
+</html>
